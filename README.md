@@ -2,13 +2,14 @@
 
 # Jennifer Wjertzoch
 
-**Senior Frontend Engineer · Accessibility Architect · Speaker · Mentor**
+**Engineering Manager (Frontend) · Accessibility Architect · Speaker**
 
-*Building accessible, scalable systems in financial services — because accessibility is risk management.*
+*Helping engineering teams build accessible software in financial services.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jenniferwjertzoch/)
+[![Agent Accessibility](https://img.shields.io/badge/Agent_Accessibility-5B21B6?style=flat-square)](https://agentaccessibility.dev/)
+[![Newsletter](https://img.shields.io/badge/Newsletter-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/newsletters/from-ui-to-a11y-architecture-7340646991921577984/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://wjertzochjennifer.medium.com/)
-[![Newsletter](https://img.shields.io/badge/Newsletter-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/newsletters/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wjertzochjennifer@gmail.com)
 
 </div>
@@ -17,73 +18,64 @@
 
 ## About Me
 
-I'm a Senior Frontend Engineer specialized in the Vue ecosystem (Vue 3, Composition API, Vuex, Nuxt), with a strong foundation in modern JavaScript (ES6+) and TypeScript. I build maintainable, high-performance, and accessible web applications for financial services, with a focus on quality, architecture, and long-term impact.
+I lead an engineering team working on business lending applications at DKB Code Factory. I coach engineers, support delivery, and work with our Web Chapter on shared web accessibility standards.
 
-My journey began in e-commerce, where I discovered the power of translating creative ideas into tangible digital products. Over time, I developed a deep passion for accessibility, not as a checklist, but as a discipline that intersects with software architecture, risk management, and user trust. At DKB Code Factory, I drive frontend innovation by building scalable Vue applications, contributing to a company-wide design system, and actively participating in the Accessibility Guild to establish shared standards across teams.
+I started in e-commerce and worked as a Senior Frontend Engineer before moving into engineering management in July 2026. I still work hands-on with Vue and TypeScript, especially on accessible components and the patterns teams reuse across applications.
 
-Beyond delivery, I'm an active voice in the tech community: I write about accessibility architecture in my LinkedIn newsletter (300+ subscribers), have spoken at WP Accessibility Day and internal DKB conferences, and will be speaking at the WeAreDevelopers World Congress in July 2026. For four years (2021–2025), I mentored and coached junior developers at CareerFoundry, supporting career changers into tech through 1:1 sessions, code reviews, and technical guidance.
+I also build [Agent Accessibility](https://agentaccessibility.dev/), where I publish tools and examples for making accessibility part of how AI coding agents build, test, and review interfaces.
+
+---
+
+## Open Source
+
+- [**Agent Accessibility Skills**](https://github.com/JenniferWjertzoch/agent-accessibility-skills) — Practical guidance for AI coding agents building, testing, and fixing accessible interfaces.
+- [**A11y Forms**](https://github.com/JenniferWjertzoch/a11y-forms) — A Vue 3 reference implementation for accessible form architecture.
+- [**The Accessibility Genome**](https://github.com/JenniferWjertzoch/accessibility-genome/blob/main/accessible-genome-cheatsheet.pdf) — A visual guide to interface semantics, keyboard behavior, and accessibility checks.
 
 ---
 
 ## Tech Stack
 
-```
-Languages    →   JavaScript (ES6+) · TypeScript · HTML · CSS (SCSS, Tailwind)
-Frameworks   →   Vue 3 · Composition API · Vuex · Nuxt.js · React
-Testing      →   Jest · Selenium
-CMS          →   Contentful · Storyblok
-Tools        →   Git · GitLab · Vite · Node.js · Docker
-Architecture →   Domain-Driven Design · Clean Code · API Design
-```
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Nuxt.js](https://img.shields.io/badge/-Nuxt.js-00DC82?style=flat-square&logo=nuxt.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![SCSS](https://img.shields.io/badge/-SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
+| Area | Technologies and practices |
+|---|---|
+| Frontend | Vue 3 · Composition API · Pinia · Nuxt · TypeScript · JavaScript · HTML · CSS · SCSS · Tailwind |
+| Architecture & accessibility | Design systems · Component architecture · WCAG 2.2 · Domain-Driven Design · API design |
+| Testing & tooling | Jest · Selenium · Vite · Git · GitLab · Node.js · Docker |
+| Additional experience | React · Vuex · Contentful · Storyblok |
 
 ---
 
 ## Speaking & Community
 
-I speak about accessibility architecture, frontend engineering, and building inclusive digital products.
+I speak about accessibility architecture, design systems, and how people and AI agents make sense of interfaces.
 
-| Event | Topic | Year |
+| Event | Talk | Date |
 |---|---|---|
-| **WeAreDevelopers World Congress** | Design Systems for the Machines - How to Make AI Understand Your UI | July 2026 |
-| **WP Accessibility Day** | Accessibility Isn’t Extra Work. It’s Risk Management. | 2025 |
+| **WeAreDevelopers World Congress** | [Design Systems for the Machines - How to Make AI Understand Your UI](https://www.wearedevelopers.com/events/world-congress-2026-europe/sessions/1052-design-systems-for) | July 9, 2026 |
+| **WP Accessibility Day** | [Accessibility Isn’t Extra Work. It’s Risk Management.](https://wpaccessibility.day/2025/sessions/accessibility-isnt-extra-work-its-risk-management/) | October 16, 2025 |
 | **DKB TECH Conference** | Accessibility Isn’t Extra Work. It’s Risk Management. | 2025 |
 
-> *"Jennifer's approach goes beyond checking a box; she treats accessibility as a strategic, cross-team discipline that impacts every stage of the product lifecycle."*
+> *“Jennifer's approach goes beyond checking a box; she treats accessibility as a strategic, cross-team discipline that impacts every stage of the product lifecycle.”*
+>
 > — Maja Loncar, WP Accessibility Day attendee
 
 ---
 
 ## Writing
 
-I write about accessibility architecture, CSS, and frontend engineering.
+I write about engineering leadership, web accessibility, and what it takes to review and ship changes when AI agents write more of the code.
 
-### LinkedIn Newsletter — *From UI to A11y Architecture*
-**303 subscribers** · Published weekly
+### From UI to A11y Architecture
 
-Following my CPSA-F journey from frontend to accessibility-first architecture — with real code, real diagrams, built in public.
-→ [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/)
+A five-part LinkedIn series on building an accessible Vue form system and what I learned on the way to CPSA-F certification.
 
-### Latest Articles on Medium & Beyond
+[Read the series on LinkedIn](https://www.linkedin.com/newsletters/from-ui-to-a11y-architecture-7340646991921577984/)
+
+### Selected Articles
 
 | Article | Publication |
 |---|---|
-| [Built-In, Not Bolted-On: Structural Accessibility in Financial Platforms](https://dkbcodefactory.com) | DKB Code Factory · 2026 |
+| [Built-In, Not Bolted-On: Structural Accessibility in Financial Platforms](https://www.dkbcodefactory.com/blog/structural-accessibility) | DKB Code Factory · 2026 |
 | [How to Make a Fully Accessible CSS-Only Carousel](https://levelup.gitconnected.com/how-to-make-a-fully-accessible-css-only-carousel-40e8bd62032b) | Level Up Coding |
 | [Accessibility on the Web](https://levelup.gitconnected.com/accessibility-on-the-web-3c7acbb17400) | Level Up Coding |
 | [The Systems Behind the Design](https://medium.com/geekculture/the-systems-behind-the-design-a7ec2b65811) | Geek Culture |
@@ -94,28 +86,24 @@ Following my CPSA-F journey from frontend to accessibility-first architecture �
 
 ## Mentoring
 
-**2021 – 2026 · CareerFoundry — Mentor & Tutor in Software Engineering**
+**CareerFoundry · Mentor & Tutor in Software Engineering · January 2021 – March 2026**
 
-For five years, I supported career changers transitioning into tech through:
-
-- 1:1 mentoring sessions tailored to each student's learning pace
-- In-depth code reviews on JavaScript, Vue.js, accessibility, and clean code
-- Coaching through technical challenges and self-doubt during difficult phases
-- Guidance on building portfolios and navigating the tech job market
+I supported career changers entering software engineering through 1:1 mentoring, code reviews, and coaching. We worked on JavaScript, Vue, accessibility, and clean code, as well as building portfolios and navigating the tech job market.
 
 ---
 
-## Certifications
+## Certifications & Training
 
-- **CPSA® Foundation Level** — iSAQB® Foundation Training in Software Architecture *(Jun 2025)*
-- **CPSA® Advanced Level – DDD** — iSAQB® Training in Domain-Driven Design *(Nov 2023)*
+- **Certified Professional for Software Architecture – Foundation Level (CPSA-F)** · iSAQB® certification · 2025
+- **Software Architecture for AI Systems (SWARC4AI)** · iSAQB® Advanced Level module · February 2026
+- **Domain-Driven Design (DDD)** · iSAQB® Advanced Level module · November 2023
 
 <div align="center">
 
-*"Accessibility Isn’t Extra Work. It’s Risk Management."*
+*“Accessibility Isn’t Extra Work. It’s Risk Management.”*
 
-**Let's connect →** [LinkedIn](https://www.linkedin.com/in/jenniferwjertzoch/) · [wjertzochjennifer@gmail.com](mailto:wjertzochjennifer@gmail.com)
+**Let's connect** · [LinkedIn](https://www.linkedin.com/in/jenniferwjertzoch/) · [Email](mailto:wjertzochjennifer@gmail.com)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=80&section=footer" />
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=80&section=footer" />
 
 </div>
